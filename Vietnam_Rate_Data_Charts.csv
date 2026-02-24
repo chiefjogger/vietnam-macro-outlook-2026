@@ -1,0 +1,81 @@
+## SHEET 1: SBV Policy Rates Timeline
+Date,Refinancing_Rate,Discount_Rate,Overnight_Cap,Event
+2019-01-01,6.25,4.25,7.25,Pre-easing
+2019-09-16,6.00,4.00,7.00,Rate cut
+2020-03-17,5.50,3.50,6.50,COVID cut 1
+2020-05-12,4.50,3.00,5.50,COVID cut 2
+2020-10-01,4.00,2.50,5.00,COVID cut 3
+2021-12-31,4.00,2.50,5.00,Hold
+2022-09-22,5.00,3.50,6.00,Hike 1
+2022-10-24,6.00,4.50,7.00,Hike 2
+2023-03-14,5.50,3.50,6.50,Cut 1
+2023-04-03,5.00,3.00,6.00,Cut 2
+2023-05-25,4.50,3.00,5.50,Cut 3
+2023-06-19,4.50,3.00,5.50,Cut 4 (discount only)
+2024-12-31,4.50,3.00,5.50,Hold through 2024
+2025-05-31,4.50,3.00,5.50,Hold through May 2025
+
+## SHEET 2: Annual Macro Indicators
+Year,Credit_Growth_Pct,M2_Growth_Pct,CPI_Avg_Pct,GDP_Growth_Pct,NPL_Ratio_Pct,Credit_to_GDP_Pct,FX_Reserves_USD_Bn
+2019,13.7,14.8,2.80,7.02,1.63,136,78
+2020,12.2,12.6,3.23,2.91,1.69,140,95
+2021,13.6,10.7,1.84,2.58,1.49,137,105
+2022,14.5,6.2,3.15,8.02,2.00,125,88
+2023,13.7,11.0,3.25,5.05,4.55,130,90
+2024,14.5,12.5,3.80,6.80,4.40,133,95
+2025,14.8,13.0,3.70,7.00,4.00,135,100
+
+## SHEET 3: Government Bond Yields (%)
+Tenor_Years,End_2022,End_2023,Mid_2024,End_2024,Early_2025
+1,5.00,1.80,1.70,2.00,2.25
+2,5.20,2.00,1.90,2.20,2.45
+3,5.30,2.10,2.00,2.35,2.60
+5,5.10,2.30,2.20,2.50,2.75
+7,5.15,2.60,2.50,2.80,3.05
+10,5.20,2.80,2.70,3.00,3.25
+15,5.30,3.10,3.00,3.20,3.45
+20,5.40,3.30,3.20,3.40,3.65
+30,5.50,3.50,3.40,3.60,3.85
+
+## SHEET 4: Regional Comparison (Early 2025)
+Country,Policy_Rate,10Y_Gov_Bond_Yield,Real_Policy_Rate,CPI_Inflation,GDP_Growth_2024
+Vietnam,4.50,3.25,0.70,3.80,6.80
+Thailand,2.25,2.65,1.45,0.80,2.80
+Indonesia,5.75,6.75,2.95,2.80,5.10
+Philippines,5.75,5.75,2.55,3.20,5.80
+Malaysia,3.00,3.90,0.80,2.20,5.00
+India,6.25,7.00,1.25,5.00,7.20
+China,3.10,1.70,2.80,0.30,5.00
+
+## SHEET 5: Deposit and Lending Rates
+Year,Short_Term_Lending_Low,Short_Term_Lending_High,Deposit_12M_Low,Deposit_12M_High,Interbank_Overnight_Avg
+2019,6.0,9.0,6.5,7.0,3.5
+2020,5.0,8.0,5.5,6.5,0.8
+2021,4.5,7.5,5.0,6.0,0.7
+2022,5.5,9.0,7.0,9.0,3.0
+2023,4.0,7.0,5.0,6.0,0.7
+2024,3.5,6.5,4.5,5.5,1.8
+2025,4.0,6.5,4.5,5.5,2.5
+
+## SHEET 6: USD/VND Exchange Rate
+Year_End,USDVND_Rate,YoY_Change_Pct
+2019,23173,-0.1
+2020,23098,-0.3
+2021,22750,-1.5
+2022,23650,3.8
+2023,24265,2.6
+2024,25250,4.1
+2025,25600,1.4
+
+## SHEET 7: Banking Sector - Top 10 by Assets (2024e)
+Rank,Bank_Name,Ticker,Total_Assets_VND_Trn,Market_Share_Pct,Type
+1,BIDV,BID,2150,13.0,State-owned
+2,Agribank,-,1950,12.0,State-owned
+3,VietinBank,CTG,1900,11.0,State-owned
+4,Vietcombank,VCB,1850,11.0,State-owned
+5,MB Bank,MBB,850,5.0,Private
+6,Techcombank,TCB,800,5.0,Private
+7,VPBank,VPB,750,4.5,Private
+8,ACB,ACB,680,4.0,Private
+9,Sacombank,STB,630,3.8,Private
+10,HDBank,HDB,530,3.2,Private
